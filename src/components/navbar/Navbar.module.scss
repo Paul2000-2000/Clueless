@@ -1,0 +1,197 @@
+.content{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 125px;
+    background-color: #161616;
+
+    .logo{
+
+        width: 150px;
+        object-fit: cover;
+        cursor: pointer;
+        transition: 0.3s ease-in;
+
+        &:hover{
+
+            transform: rotate(-25deg) scale(1.15);
+
+        }
+
+    }
+
+    .list{
+
+        display: flex;
+        align-items: center;
+        gap: 35px;
+
+        .item{
+
+            list-style-type: none;
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+
+        }
+
+        .itemM{
+
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+
+            .icon{
+
+                width: 15px;
+                height: 15px;
+
+            }
+
+        }
+
+        .action{
+
+            width: 200px;
+            height: 40px;
+            background-color: #FFD43D;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+
+            transition: 0.5s ease-in;
+
+            &:hover{
+
+              scale: 1.15;
+              background-color: white;
+              color: black;
+
+            }
+                    
+        }
+
+    }
+
+    .iconResp{
+
+        display: none;
+
+    }
+
+    .listResp{
+
+        display: none;
+
+    }
+    
+}
+
+.noPadding {
+    padding: 0 !important;
+  }
+
+
+@media screen and (max-width:1250px) {
+    
+    .content{
+
+        padding: 10px 35px;
+
+        .list{
+
+            gap: 10px;
+
+        }
+                
+    }
+
+}
+
+@media screen and (max-width:768px){
+
+    .content{
+
+        .list{
+
+            display: none;
+
+        }
+
+        .iconResp{
+
+            display: block;
+            color: white;
+            width: 35px;
+            height: 35px;
+                        
+        }
+
+        .listResp {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 999;
+            background-color: #161616;
+            padding: 40px 20px;
+
+            .close{
+
+                position: absolute;
+                top:35px;
+                right: 35px;
+                color: white;
+                cursor: pointer;
+                width: 35px;
+                height: 35px;
+                            
+            }
+          
+            .listRespItem {
+              color: white;
+              font-size: 20px;
+              font-weight: 500;
+              cursor: pointer;
+
+              &:hover{
+
+                color: red;
+                            
+              }
+            }
+          
+            .actionResp {
+              width: 220px;
+              height: 45px;
+              background-color: #FFD43D;
+              border: none;
+              font-weight: bold;
+              font-size: 16px;
+              cursor: pointer;
+              transition: 0.5s ease-in;
+
+              &:hover{
+
+                scale: 1.15;
+                background-color: white;
+                color: black;
+
+              }
+            }
+          }
+                    
+    }
+
+    
+}

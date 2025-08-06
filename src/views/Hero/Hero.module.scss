@@ -1,0 +1,130 @@
+.content{
+
+    padding: 175px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    text-align: center;
+    background: radial-gradient(circle at center, #0c1e3a 0%, #0b0b0b 100%);
+
+    .title{
+
+        
+        color: white;
+        font-weight: bold;
+        font-size: 36px;
+        width: 45%;
+
+        .sp{
+
+            color: #FFD43D;
+                    
+        }
+        
+    }
+
+    .message{
+
+        color: white;
+        font-size: 22px;
+        width: 50%;
+                
+    }
+
+    .action{
+
+        width: 225px;
+        height: 50px;
+        background-color: #FFD43D;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+
+        transition: 0.5s ease-in;
+
+        &:hover{
+
+          scale: 1.15;
+          background-color: white;
+          color: black;
+
+        }
+                
+    }
+
+}
+
+
+@media screen and (max-width:1024px) {
+
+    .content{
+
+        padding: 135px 15px;
+
+        .title{
+
+            font-size: 30px;
+
+        }
+
+        .message{
+
+            
+            font-size: 18px;
+
+        }
+
+    }
+    
+}
+
+@media screen and (max-width:768px){
+
+    .content{
+
+        padding: 110px 0px;
+
+        .title{
+
+            width: 75%;
+
+        }
+
+        .message{
+
+            width: 70%;
+            font-size: 20px;
+
+        }
+
+    }
+
+}
+
+@media screen and (max-width:425px){
+
+    .content{
+
+        padding: 100px 15px;
+
+        .title{
+
+            width: 85%;
+    
+        }
+    
+        .message{
+    
+            width: 90%;
+            font-size: 20px;
+    
+        }
+
+    }
+
+   
+
+
+}
