@@ -43,10 +43,18 @@
         color: #1539BE;
         cursor: pointer;
 
-        .actonText{
+        .actionText{
 
             font-size: 16px;
+
             
+            
+        }
+
+        &:hover{
+
+            color: red;
+
         }
 
         .icon{
